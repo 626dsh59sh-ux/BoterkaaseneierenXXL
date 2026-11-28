@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Boter-Kaas-Eieren XXL",
-  description: "De grootste potje boter-kaas-eieren: tot 7x7 met 5 op een rij!",
+  title: "Ultimele Boter-Kaas-Eieren XXL",
+  description:
+    "De ultieme versie van boter-kaas-eieren: 9 veldjes in 1 bord, en jouw zet bepaalt waar je tegenstander speelt!",
 };
 
 export default function RootLayout({

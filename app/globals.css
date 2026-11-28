@@ -44,6 +44,102 @@ h1 .xxl {
   font-size: 1.3em;
 }
 
+.bigboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  background: var(--donker);
+  border: 5px solid var(--donker);
+  border-radius: 24px;
+  padding: 14px;
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.3);
+  width: min(92vw, 560px);
+}
+
+.smallboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 3px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  padding: 6px;
+  aspect-ratio: 1;
+  position: relative;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.smallboard.actief {
+  border-color: var(--geel);
+  background: rgba(255, 209, 102, 0.18);
+  box-shadow: 0 0 12px rgba(255, 209, 102, 0.6), inset 0 0 8px rgba(255, 209, 102, 0.2);
+}
+
+.smallboard.gewonnen-x {
+  background: var(--oranje);
+  border-color: var(--oranje);
+}
+
+.smallboard.gewonnen-o {
+  background: var(--blauw);
+  border-color: var(--blauw);
+}
+
+.bordje-winnaar {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(2.5rem, 12vw, 5rem);
+  font-weight: bold;
+  color: var(--wit);
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+  animation: pop 0.25s ease-out;
+  pointer-events: none;
+}
+
+.bordje-winnaar.gelijk {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.cell.mini {
+  font-size: clamp(0.8rem, 3vw, 1.4rem);
+  border-radius: 8px;
+}
+
+.cell.mini.leeg {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cell.mini.leeg:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}
+
+.regels {
+  background: var(--wit);
+  border: 3px solid var(--donker);
+  border-radius: 16px;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25);
+  padding: 12px 18px;
+  max-width: 560px;
+  width: min(92vw, 560px);
+  font-size: 0.95rem;
+}
+
+.regels summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--paars);
+}
+
+.regels ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
 .tagline {
   margin: -12px 0 0;
   color: var(--wit);

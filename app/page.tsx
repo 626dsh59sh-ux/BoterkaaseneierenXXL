@@ -1,9 +1,9 @@
-import Game from "@/components/Game";
+import UltimateGame from "@/components/UltimateGame";
 
 export default function Home() {
   return (
     <main>
-      <Game />
+      <UltimateGame />
     </main>
   );
 }
